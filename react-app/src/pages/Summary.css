@@ -1,0 +1,28 @@
+/* Summary Styles */
+
+.summary {
+    display:flex;
+    justify-content: center;
+}
+
+.summary-container {
+    display: flex;
+    flex-direction: column; /* Align children/elements vertically */
+    justify-content: center; /* Center items vertically */
+    align-items: center; /* Center items horizontally */
+    min-height: 25vh;
+    border-radius: 10px;
+    border-style: solid;
+    width: 400px;
+    margin-top: 2em;
+}
+
+.item {
+    width: 100%;
+    font-size: large;
+    border: none;
+}
+
+hr {
+    width: 90%;
+}

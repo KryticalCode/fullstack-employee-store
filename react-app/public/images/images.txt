@@ -1,0 +1,21 @@
+All vegetable images sourced from Unsplash [https://unsplash.com/]
+
+capsicum - https://unsplash.com/photos/a-group-of-red-tomatoes-mil-bxYSstw
+carrot - https://unsplash.com/photos/a-pile-of-carrots-with-green-tops-and-leaves-IZq1FV87qpM
+corn - https://unsplash.com/photos/a-close-up-of-corn-on-the-cob-HE_MjmWh9eQ
+cucumber - https://unsplash.com/photos/green-cucumber-lot-Ky6x9T8j128
+lettuce - https://unsplash.com/photos/green-and-white-leaves-on-white-background-e2ZNgrXmZgM
+mushrooms - https://unsplash.com/photos/bunch-of-white-mushrooms-Ql9oYxramg0
+onion - https://unsplash.com/photos/a-pile-of-onions-sitting-next-to-each-other-0CXbRQpk1xc?utm_content=creditShareLink&utm_medium=referral&utm_source=unsplash
+potatoes - https://unsplash.com/photos/brown-potato-lot-B0s3Xndk6tw
+tomato - https://unsplash.com/photos/red-cherry-tomatoes-nM6qrtnVKn8
+zucchini - https://unsplash.com/photos/green-and-yellow-cucumber-lot-T78BW9onx-I
+
+Icons sourced from flaticon [https://www.flaticon.com/]
+
+star_full made by Corner Pixel - https://www.flaticon.com/free-icon/star_9715468
+star_empty made by Corner Pixel - https://www.flaticon.com/free-icon/star_9573416?related_id=9715468&origin=search
+
+shopping_cart made by Freepik - https://www.flaticon.com/free-icon/shopping-cart_1170627?term=cart&related_id=1170627&origin=search
+
+plant made by juicy_fish - https://www.flaticon.com/free-icon/plant_7963920

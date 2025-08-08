@@ -1,0 +1,12 @@
+/* App.css */
+/* Global Styles */
+/* Reset CSS */
+
+body {
+  font-family: 'Arial', sans-serif;
+}
+
+/* Fixes the footer covering the bottom of the page */
+#root {
+  padding-bottom:60px;
+}

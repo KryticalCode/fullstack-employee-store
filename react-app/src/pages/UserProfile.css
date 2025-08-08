@@ -1,0 +1,67 @@
+.profile-container {
+    display: flex;
+    flex-direction: column; /* Align children/elements vertically */
+    justify-content: center; /* Center items vertically */
+    align-items: center; /* Center items horizontally */
+    min-height: 25vh;
+    border-radius: 10px;
+}
+
+.profile-form {
+    width: 400px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+.profile-container h1 {
+    font-size: 32px;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.profile-container input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box
+}
+
+.profile-container input:read-only {
+    background-color: #d0d0d0;
+}
+
+.profile-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #8177b9;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.profile-container button:disabled {
+    background-color: #35334f;
+}
+
+.profile-container button[id="delete"] {
+    background-color: #9b0000;
+}
+
+/* Pop-up message */
+.popup {
+    padding:10px;
+    background-color: #28a;
+    color: #fff;
+    border-radius: 4px;
+    margin-top: 10px;
+}

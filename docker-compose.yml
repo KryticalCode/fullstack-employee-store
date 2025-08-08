@@ -1,0 +1,48 @@
+version: "3.8"
+
+services:
+  database:
+    image: mysql:8.0
+    container_name: mysql-db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: soil_employee_store
+      MYSQL_USER: store_admin
+      MYSQL_PASSWORD: StorePass123! # would use environment variables in production || not needed for this use-case
+    ports:
+      - "3307:3306" # Changed from 3306:3306 to avoid conflict , MySQL is running on container port 3306 <- " host:container" format / docker will map port 3306 inside the container to port 3307 on the host
+    volumes:
+      - db_data:/var/lib/mysql
+    restart: unless-stopped
+    # mysqladmin ping is a built-in health check command,
+    # returns success only when MySql can accept connections
+    # this is used to ensure that the database is ready before the backend starts and connects to it
+    # initially, the CONTAINER was complete, and it passed the depends_on condition, but the database internally was not finished starting
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      timeout: 20s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+    container_name: backend-api
+    depends_on:
+      database:
+        condition: service_healthy
+    ports:
+      - "4000:4000"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./react-app
+    container_name: react-frontend
+    depends_on:
+      - backend
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+volumes:
+  db_data:

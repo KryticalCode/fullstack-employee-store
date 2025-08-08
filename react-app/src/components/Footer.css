@@ -1,0 +1,19 @@
+/* Footer.css */
+
+.footer {
+  background-color: #7280bd;
+  padding: 20px;
+  text-align: left;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  z-index: 999; /* Ensure the footer appears above other content */
+  background-image: linear-gradient(to right, #553c9a 45%, #ee4b2b);
+}
+
+.footer p {
+  color: #ffffff;
+  font-size: 14px;
+  margin: 0;
+}

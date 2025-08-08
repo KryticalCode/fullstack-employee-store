@@ -1,0 +1,77 @@
+/* Navbar.css */
+
+#navbar-grad {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-image:linear-gradient(to right, #553c9a 45%, #ee4b2b);
+    border-radius: 10px;
+}
+
+li {
+    float: left;
+    border-right: 1px solid #bbb
+}
+
+li:last-child {
+    border-right: none;
+}
+
+li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li a:hover:not(.active) {
+    background-color: rgb(29, 29, 79);
+}
+
+.active {
+    background-color: #b8ad;
+}
+
+li, button {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+}
+
+#cart-button {
+    display: block;
+    color: white;
+    text-align: right;
+    padding: 14px 16px;
+    text-decoration: none;
+    background-color: transparent;
+    border: none;
+    border-right: 1px solid #bbb;
+    position: absolute;
+    width: 96px;
+    height: 48px;
+}
+
+#cart-button:hover {
+    background-color: rgb(29, 29, 79);
+}
+
+#cart-button.active {
+    background-color: #b8adad;
+}
+
+#open-cart img {
+    height: 32px;
+    margin: 8px 0 8px 10px;
+    pointer-events: none;
+}
+
+#open-cart {
+    display: flex;
+    justify-content: left;
+}
+
+button {
+    background-color: linear-gradient(to right, #553c9a 45%, #ee4b2b);
+}
